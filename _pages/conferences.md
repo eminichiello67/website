@@ -7,6 +7,10 @@ nav: true
 nav_order: 6
 ---
 
+Conferences I'll be attending. If you are as well, reach out!
+## 2027:
+* [Joint Mathematics Meetings](https://jointmathematicsmeetings.org/meetings/national/jmm2027/jmm2027-home), Chicago, January 12-15, 2027.
+
 Conferences I've attended:
 
 ## 2026:

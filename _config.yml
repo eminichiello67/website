@@ -248,6 +248,9 @@ exclude:
   - gems/
   - migrations/
   - vendor
+  - .agents
+  - .claude
+  - .codex
 keep_files:
   - CNAME
   - .nojekyll
