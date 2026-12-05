@@ -24,7 +24,7 @@ If you know of any other resources for compassionate mathematics, let me know.
 
 ## AI
 
-I use AI a bunch in my research, to look for papers, to think about problems and to generate ideas. I think it is an incredibly powerful tool, and I am unconcerned about the idea of "AI killing math." The point of mathematics is for humans to understand mathematics, and by definition we need humans for that. However, I am very concerned about the effects AI may have on young mathematicians, and the potential for many brilliant minds to be turned away from mathematics by the endless cacophony of AI math doomerism.
+I use AI in my reserach: to look for papers, to think about problems and to generate ideas. I think it is an incredibly powerful tool, and I am unconcerned about the idea of "AI killing math." The point of mathematics is for humans to understand mathematics, and by definition we need humans for that. However, I am very concerned about the effects AI may have on young mathematicians, on the structure of the field as a whole, and the potential for many brilliant minds to be turned away from mathematics by the endless cacophony of AI math doomerism.
 
 I am also very concerned about the possibility of AI use exacerbating mental illness. I've attached some links on AI-psychosis below:
 * [AI Psychosis Awareness](https://www.ai-psychosis.info/research)
