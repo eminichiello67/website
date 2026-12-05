@@ -24,7 +24,7 @@ If you know of any other resources for compassionate mathematics, let me know.
 
 ## AI
 
-I use AI in my reserach: to look for papers, to think about problems and to generate ideas. I think it is an incredibly powerful tool, and I am unconcerned about the idea of "AI killing math." The point of mathematics is for humans to understand mathematics, and by definition we need humans for that. However, I am very concerned about the effects AI may have on young mathematicians, on the structure of the field as a whole, and the potential for many brilliant minds to be turned away from mathematics by the endless cacophony of AI math doomerism.
+Full disclosure: I have used AI in my research: to look for papers, to think about problems and to generate ideas. I think it is an incredibly powerful tool, and I am unconcerned about the idea of "AI killing math." The point of mathematics is for humans to understand mathematics, and by definition we need humans for that. However, I am very concerned about the effects AI may have on young mathematicians, on the structure of the field as a whole, and the potential for many brilliant minds to be turned away from mathematics by the endless cacophony of AI math doomerism.
 
 I am also very concerned about the possibility of AI use exacerbating mental illness. I've attached some links on AI-psychosis below:
 * [AI Psychosis Awareness](https://www.ai-psychosis.info/research)
@@ -32,6 +32,6 @@ I am also very concerned about the possibility of AI use exacerbating mental ill
 * [Delusional Experiences Emerging From AI Chatbot Interactions or “AI Psychosis” - Hudon, Stip, JMIR Mental Health 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12712562/)
 * [2026 preprint on AI psychosis electronic health record analysis](https://www.medrxiv.org/content/10.64898/2026.06.04.26354939v1.full.pdf)
 
-Here are some links about the future of mathematics in the AI era:
+Here are some links about the future of mathematics in the AI era. I don't necessarily agree with or endorse the takes presented here, but I think they are a nice starting place for a discussion:
 * [Terence Tao - Mathematics in the Age of AI - ICM 2026 Public Lectures](https://www.youtube.com/watch?v=M0--ZH1lOzg)
 * [3Blue1Brown - There's never been a better time to go into math](https://www.youtube.com/watch?v=LKrwhjOI8Nc)

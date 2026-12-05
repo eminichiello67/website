@@ -29,4 +29,4 @@ Conferences I've attended:
 
 
 ## 2024:
-* [Applied Category Theory 2024](https://oxford24.github.io/act_cfp.html) - I gave a talk on Proqueries and Praqueries, check out the Talks page.
+* [Applied Category Theory 2024](https://oxford24.github.io/act_cfp.html), Oxford University, June 17-21, 2024 - I gave a talk here, check out the Talks page.
